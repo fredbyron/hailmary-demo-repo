@@ -1,0 +1,8 @@
+{
+  "name": "hailmary-demo-repo",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "bun test"
+  }
+}
